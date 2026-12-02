@@ -419,8 +419,9 @@ python -m unittest discover -s .\tests -p test_eds_to_json.py
 ### DS402 外部模型故障与超时
 
 显式启用单轴 external PP 的配置与专用 SI 接口见
-[英文配置说明](README.md#ds402-pp-configuration)
-模型交换已改为 `motor_drive_` 私有邮箱，不再经由 OD/batch。
+[英文配置说明](README.md#ds402-pp-configuration) 和
+[模型模拟从站](tests/modsim_app/README.md)。既有 C ABI 布局未改变，
+但模型交换已改为 `motor_drive_` 私有邮箱，不再经由 OD/batch。
 external 必须显式配置 `device_adapter`（含有效 `counts_per_revolution`）及五个超时。
 
 **迁移要求**：从模型 JSON 删除原 `0x2F00..0x2F05` 交换扩展，从宿主删除对应
