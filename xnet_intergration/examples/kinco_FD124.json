@@ -433,7 +433,7 @@
         {
           "subindex": 10,
           "type": "INTEGER16",
-          "value": 0,
+          "value": 1000,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -441,7 +441,7 @@
         {
           "subindex": 11,
           "type": "INTEGER16",
-          "value": 0,
+          "value": 1000,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -449,7 +449,7 @@
         {
           "subindex": 12,
           "type": "INTEGER16",
-          "value": 0,
+          "value": 8192,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -758,7 +758,7 @@
     {
       "index": "0x6040",
       "type": "UNSIGNED16",
-      "value": 0,
+      "value": 6,
       "access": "rw",
       "pdo": "both",
       "local_write": true
@@ -773,7 +773,7 @@
     {
       "index": "0x605A",
       "type": "INTEGER16",
-      "value": 0,
+      "value": 2,
       "access": "rw",
       "pdo": "none",
       "local_write": true
@@ -781,7 +781,7 @@
     {
       "index": "0x605B",
       "type": "INTEGER16",
-      "value": 0,
+      "value": 2,
       "access": "rw",
       "pdo": "none",
       "local_write": true
@@ -789,7 +789,7 @@
     {
       "index": "0x605C",
       "type": "INTEGER16",
-      "value": 0,
+      "value": 2,
       "access": "rw",
       "pdo": "none",
       "local_write": true
@@ -797,7 +797,7 @@
     {
       "index": "0x605D",
       "type": "INTEGER16",
-      "value": 0,
+      "value": 1,
       "access": "rw",
       "pdo": "none",
       "local_write": true
@@ -843,7 +843,7 @@
     {
       "index": "0x6065",
       "type": "UNSIGNED32",
-      "value": 0,
+      "value": 10000,
       "access": "rw",
       "pdo": "both",
       "local_write": true
@@ -851,7 +851,7 @@
     {
       "index": "0x6067",
       "type": "UNSIGNED32",
-      "value": 0,
+      "value": 10,
       "access": "rw",
       "pdo": "none",
       "local_write": true
@@ -859,7 +859,7 @@
     {
       "index": "0x6068",
       "type": "UNSIGNED16",
-      "value": 0,
+      "value": 10,
       "access": "rw",
       "pdo": "both",
       "local_write": true
@@ -897,7 +897,7 @@
     {
       "index": "0x6073",
       "type": "UNSIGNED16",
-      "value": 0,
+      "value": 10,
       "access": "rw",
       "pdo": "both",
       "local_write": true
@@ -971,7 +971,7 @@
         {
           "subindex": 1,
           "type": "INTEGER32",
-          "value": 0,
+          "value": 100,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1005,7 +1005,7 @@
     {
       "index": "0x6080",
       "type": "UNSIGNED16",
-      "value": 0,
+      "value": 5000,
       "access": "rw",
       "pdo": "none",
       "local_write": true
@@ -1095,7 +1095,7 @@
         {
           "subindex": 5,
           "type": "UNSIGNED8",
-          "value": 0,
+          "value": 1,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1103,7 +1103,7 @@
         {
           "subindex": 6,
           "type": "UNSIGNED8",
-          "value": 0,
+          "value": 1,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1307,7 +1307,7 @@
         {
           "subindex": 3,
           "type": "UNSIGNED16",
-          "value": 0,
+          "value": 10,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1371,7 +1371,7 @@
         {
           "subindex": 11,
           "type": "INTEGER16",
-          "value": 0,
+          "value": 2000,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1423,7 +1423,7 @@
         {
           "subindex": 3,
           "type": "UNSIGNED8",
-          "value": 0,
+          "value": 45,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1463,7 +1463,7 @@
         {
           "subindex": 8,
           "type": "INTEGER32",
-          "value": 0,
+          "value": 524287,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1499,7 +1499,7 @@
         {
           "subindex": 1,
           "type": "INTEGER16",
-          "value": 0,
+          "value": 1000,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1507,7 +1507,7 @@
         {
           "subindex": 2,
           "type": "INTEGER16",
-          "value": 0,
+          "value": 256,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1515,7 +1515,7 @@
         {
           "subindex": 3,
           "type": "INTEGER16",
-          "value": 0,
+          "value": 32767,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1523,7 +1523,7 @@
         {
           "subindex": 4,
           "type": "UNSIGNED8",
-          "value": 0,
+          "value": 1,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1531,7 +1531,7 @@
         {
           "subindex": 5,
           "type": "UNSIGNED16",
-          "value": 0,
+          "value": 1,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1574,7 +1574,7 @@
         {
           "subindex": 1,
           "type": "UNSIGNED16",
-          "value": 0,
+          "value": 16459,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1582,7 +1582,7 @@
         {
           "subindex": 2,
           "type": "UNSIGNED8",
-          "value": 0,
+          "value": 4,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1606,7 +1606,7 @@
         {
           "subindex": 5,
           "type": "UNSIGNED8",
-          "value": 0,
+          "value": 3,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1614,7 +1614,7 @@
         {
           "subindex": 6,
           "type": "UNSIGNED8",
-          "value": 0,
+          "value": 1,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1622,7 +1622,7 @@
         {
           "subindex": 7,
           "type": "INTEGER16",
-          "value": 0,
+          "value": 552,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1630,7 +1630,7 @@
         {
           "subindex": 8,
           "type": "UNSIGNED16",
-          "value": 0,
+          "value": 1000,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1638,7 +1638,7 @@
         {
           "subindex": 9,
           "type": "UNSIGNED16",
-          "value": 0,
+          "value": 54,
           "access": "rw",
           "pdo": "none",
           "local_write": true
@@ -1646,7 +1646,7 @@
         {
           "subindex": 10,
           "type": "UNSIGNED16",
-          "value": 0,
+          "value": 300,
           "access": "rw",
           "pdo": "none",
           "local_write": true
