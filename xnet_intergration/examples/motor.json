@@ -1,0 +1,19 @@
+{
+  "period_us": 2000,
+  "action_delay_us": 10000,
+  "position_gain": 40,
+  "velocity_time_constant_s": 0.01,
+  "max_velocity": 125.66370614359172,
+  "max_acceleration": 1256.6370614359173,
+  "stop_deceleration": 628.3185307179587,
+  "min_position": -628.3185307179587,
+  "max_position": 628.3185307179587,
+  "initial_position": 0,
+  "fault_class": 0,
+  "fault_detail": 0,
+  "fault_after_us": 0,
+  "fault_duration_us": 0,
+  "freeze_feedback_after_us": 0,
+  "freeze_heartbeat_after_us": 0,
+  "error_action": 0
+}
