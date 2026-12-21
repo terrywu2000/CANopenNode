@@ -42,6 +42,7 @@ struct Options {
     fs::path config;
     fs::path motor;
     uint32_t duration_seconds = 0;
+    bool debug = false;
 };
 
 inline void usage(std::ostream& out) {
@@ -55,6 +56,11 @@ inline Options parse_options(int argc, char** argv, bool with_motor = false) {
     bool duration_seen = false;
     for (int i = 1; i < argc; ++i) {
         const std::string option = argv[i];
+        if (with_motor && option == "--debug") {
+            if (result.debug) throw std::runtime_error("duplicate --debug");
+            result.debug = true;
+            continue;
+        }
         if (option != "--lib" && option != "--config" && option != "--duration"
             && !(with_motor && option == "--motor"))
             throw std::runtime_error("unknown option: " + option);
